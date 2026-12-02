@@ -1,0 +1,46 @@
+body {
+    background-color: #2b2d42;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 20px;
+    align-items: center;
+    background-color: white;
+    width: 340px;
+    height: 280px;
+}
+.card p{
+    color: gray;
+    margin: 0;
+}
+.card h1{
+    margin: 0;
+}
+button {
+    background-color: #ef8354;
+    max-width: 100%;
+    border: none;
+    width: 261px;
+    height: 25px;
+    text-decoration-color: white;
+    margin: 50px 0 0 0;
+    border-radius: 6px;
+}
+.card_button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+.card_info {
+    height: 240px;
+    display: flex;
+    flex-direction: column;
+    
+}
