@@ -12,4 +12,8 @@ button.addEventListener("click", function() {
         result.textContent = "Introduceti valori valide mai mari ca 0!";
         return;
     }
+     
+    const consumption = (litre / km) * 100;
+    result.style.color = "#2b2d42";
+    result.textContent = `Consumul mediu este: ${consumption.toFixed(2)} L/100km`;
 });
