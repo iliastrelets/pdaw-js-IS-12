@@ -14,7 +14,7 @@ body {
     border-radius: 20px;
     align-items: center;
     background-color: white;
-    width: 360px;
+    width: 300px;
     min-height: 280px;
 }
 .card p{
@@ -36,7 +36,7 @@ button {
     margin: 15px 0 0 0;
     border-radius: 6px;
     cursor: pointer;
-    font-size: bold;
+    font-size: 16px;
 }
 button:hover {
     background-color: #d96b3c;
@@ -68,7 +68,7 @@ img {
     width: 20px;
     height: 20px;
 }
-#error-msg {
+.error-msg {
     color: #e63946;
     font-size: 13px;
     margin: 0 0 8px 0;

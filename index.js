@@ -8,8 +8,8 @@ const result = document.getElementById("result");
 button.addEventListener("click", function() {
     const litre = parseFloat(inputLitre.value);
     const km = parseFloat(inputKm.value);
-    const isLitreInvalid = isNaN(litre) || litre < 1 || litre > 200;
-    const isKmInvalid = isNaN(km) || km < 10 || km > 5000;
+    const isLitreInvalid = Number.isNaN(litre) || litre < 1 || litre > 200;
+    const isKmInvalid = Number.isNaN(km) || km < 10 || km > 5000;
 
     if (isLitreInvalid) {
         inputLitre.classList.add("input-error");
